@@ -19,7 +19,7 @@ function getIconEmoji(code, isNight) {
 }
 
 function getWeatherByCity(city) {
-  const URL = `http://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}&days=4`;
+  const URL = `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}&days=4`;
   fetch(URL)
     .then((res) => res.json())
     .then((data) => {
